@@ -10,3 +10,11 @@
 |:--|:--|:--|:--|
 |USER_ID|VARCHAR2 (20)|NO|PK|
 |USER_NAME|VARCHAR2 (50)|NO||
+
+## ROOM
+|COLUMN NAME|DATA TYPE|NULLABLE|KEY|
+|:--|:--|:--|:--|
+
+## BILLING
+|COLUMN NAME|DATA TYPE|NULLABLE|KEY|
+|:--|:--|:--|:--|
